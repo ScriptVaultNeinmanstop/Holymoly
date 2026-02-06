@@ -1,0 +1,133 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SilentHub</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }body {
+  font-family: 'Inter', sans-serif;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #1f2933, #0b0f14 70%);
+  color: #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.container {
+  text-align: center;
+  padding: 48px 32px;
+  max-width: 600px;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 24px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+  animation: fadeIn 1.2s ease forwards;
+}
+
+h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+}
+
+h1 span {
+  background: linear-gradient(135deg, #8b5cf6, #22d3ee);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #cbd5f5;
+  margin-bottom: 36px;
+}
+
+.discord-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 28px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #fff;
+  text-decoration: none;
+  background: linear-gradient(135deg, #5865F2, #4752c4);
+  border-radius: 999px;
+  box-shadow: 0 10px 30px rgba(88, 101, 242, 0.4);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.discord-btn:hover {
+  transform: translateY(-3px) scale(1.03);
+  box-shadow: 0 16px 40px rgba(88, 101, 242, 0.6);
+}
+
+.discord-btn:active {
+  transform: translateY(0) scale(0.98);
+}
+
+.glow {
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(139, 92, 246, 0.25), transparent 70%);
+  top: -120px;
+  left: -120px;
+  filter: blur(40px);
+  animation: float 8s ease-in-out infinite;
+}
+
+.glow.second {
+  top: auto;
+  left: auto;
+  bottom: -140px;
+  right: -140px;
+  background: radial-gradient(circle, rgba(34, 211, 238, 0.25), transparent 70%);
+  animation-delay: 3s;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(30px);
+  }
+}
+
+  </style>
+</head>
+<body>
+  <div class="glow"></div>
+  <div class="glow second"></div>  <div class="container">
+    <h1><span>Silent</span>Hub</h1>
+    <p>
+      Welcome to SilentHub.
+      A clean, focused Discord community for people who value quality, privacy, and chill vibes.
+    </p>
+    <a class="discord-btn" href="https://discord.gg/NGEMSasjjG" target="_blank" rel="noopener noreferrer">
+      Join our Discord
+    </a>
+  </div>
+</body>
+</html>
